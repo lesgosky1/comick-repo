@@ -1,0 +1,11 @@
+[
+  {
+    "name": "Comick",
+    "pkg": "eu.kanade.tachiyomi.extension.comick",
+    "lang": "en",
+    "apk": "https://raw.githubusercontent.com/lesgosky1/comick-repo/main/comick.apk",
+    "version_code": 1,
+    "version": "1.0.0",
+    "nsfw": false
+  }
+]
